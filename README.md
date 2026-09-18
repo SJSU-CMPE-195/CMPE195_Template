@@ -167,4 +167,4 @@ This project is licensed under the <FILL IN> License - see the [LICENSE](LICENSE
 
 ---
 
-*CMPE 195A/B - Senior Design Project | San Jose State University | Spring 2026*
+*CMPE 195A/B - Senior Design Project | San Jose State University*
